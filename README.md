@@ -115,7 +115,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vidya0907&icon=0&color=0" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Vidya0907&style=flat-square&color=blue" alt="Profile Views"/>
 </p>
 
 <p align="center">
